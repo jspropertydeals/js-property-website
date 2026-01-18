@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Services by JS Property Consultants: Residential properties, luxury villas, commercial properties, investment properties, and property consultation in Jalandhar.">
+    <title>Services - JS Property Consultants</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">JS Property Consultants</div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="properties.html">Properties</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+            <div class="contact-info">
+                <a href="tel:9815426094">📞 9815426094</a>
+                <a href="mailto:jspropertydeals@gmail.com">📧 JS Property Deals</a>
+            </div>
+        </nav>
+    </header>
+
+    <section id="services">
+        <h1>Our Services</h1>
+        <div class="service-grid">
+            <div class="service-card">
+                <h3>Residential Properties</h3>
+                <p>Find your dream home in Jalandhar's prime residential areas.</p>
+            </div>
+            <div class="service-card">
+                <h3>Luxury Villas & Kothis</h3>
+                <p>Exclusive luxury options for discerning buyers.</p>
+            </div>
+            <div class="service-card">
+                <h3>Commercial Properties</h3>
+                <p>Prime commercial spaces on GT Road and Urban Estate.</p>
+            </div>
+            <div class="service-card">
+                <h3>Investment Properties</h3>
+                <p>High-ROI investments in Model Town and Arya Nagar.</p>
+            </div>
+            <div class="service-card">
+                <h3>Property Consultation</h3>
+                <p>Expert advice on buying, selling, and investing.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>JS Property Consultants – Your Trusted Real Estate Partner in Jalandhar</p>
+        <div class="footer-details">
+            <span>📞 9815426094</span>
+            <span>📧 jspropertydeals@gmail.com</span>
+            <span>📍 Arya Nagar, Jalandhar</span>
+        </div>
+        <div class="social-icons">
+            <a href="#">Facebook</a>
+            <a href="#">Instagram</a>
+            <a href="#">LinkedIn</a>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

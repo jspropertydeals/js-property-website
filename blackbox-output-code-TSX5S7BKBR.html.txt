@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Properties for sale in Jalandhar: Residential, commercial, and investment properties in Arya Nagar, Model Town, Urban Estate, and GT Road.">
+    <title>Properties - JS Property Consultants</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">JS Property Consultants</div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="properties.html">Properties</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+            <div class="contact-info">
+                <a href="tel:9815426094">📞 9815426094</a>
+                <a href="mailto:jspropertydeals@gmail.com">📧 JS Property Deals</a>
+            </div>
+        </nav>
+    </header>
+
+    <section id="properties">
+        <h1>Available Properties in Jalandhar</h1>
+        <div class="property-grid">
+            <!-- Repeat for multiple listings -->
+            <div class="property-card">
+                <img src="assets/property1.jpg" alt="Luxury Villa in Arya Nagar">
+                <h3>Luxury Villa - Arya Nagar</h3>
+                <p>₹2.5 Cr | 4 BHK | 3000 sq ft | Near GT Road</p>
+                <a href="contact.html" class="btn small">Inquire Now</a>
+            </div>
+            <div class="property-card">
+                <img src="assets/property2.jpg" alt="Commercial Space on GT Road">
+                <h3>Commercial Space - GT Road</h3>
+                <p>₹1.8 Cr | 2000 sq ft | High Traffic Area</p>
+                <a href="contact.html" class="btn small">Inquire Now</a>
+            </div>
+            <!-- Add more cards as needed -->
+        </div>
+    </section>
+
+    <footer>
+        <p>JS Property Consultants – Your Trusted Real Estate Partner in Jalandhar</p>
+        <div class="footer-details">
+            <span>📞 9815426094</span>
+            <span>📧 jspropertydeals@gmail.com</span>
+            <span>📍 Arya Nagar, Jalandhar</span>
+        </div>
+        <div class="social-icons">
+            <a href="#">Facebook</a>
+            <a href="#">Instagram</a>
+            <a href="#">LinkedIn</a>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
